@@ -49,7 +49,9 @@ SELECT * FROM person
 WHERE address_street_name = 'Franklin Ave' AND name like 'Annabel%';
 ```
 <img width="815" height="360" alt="Screenshot 2026-03-18 112756" src="https://github.com/user-attachments/assets/33d53261-4e42-4682-8956-79b4b39b99e6" />
+
 ### Step 3: Extracting The Testimonies
+
 The search continues after gathering their testimonies. While this took some time, whe dealing with a nurder case its best to be efficient. In doing so its best to use a JOIN query such as the one below.
 
 ```sql
@@ -148,7 +150,9 @@ ON i.person_id = p.id
 WHERE i.person_id = '14887' OR i.person_id = '16371';
 ```
 <img width="997" height="521" alt="Screenshot 2026-03-19 112851" src="https://github.com/user-attachments/assets/326d70a8-bcbb-4760-be91-3a5b1c8388ff" />
+
 ### Step 4: Filtering The Suspects
+
 The next logical step is to identify any Get Fit Now Gym members associated with a vehicle plate containing 'H42W'. Since the witness could only recall a partial plate, I utilized the SQL wildcard % character to search for all possible matches within the drivers_license table.
  ```sql 
  ---Without JOIN
@@ -183,6 +187,7 @@ WHERE g.name ='Annabel Miller' OR g.name ='Jeremy Bowers' AND check_in_date = '2
 <img width="982" height="434" alt="Screenshot 2026-03-19 131639" src="https://github.com/user-attachments/assets/5e13f1d2-317f-4fed-bd9a-5d51011e3a10" />
 
 ### Step 5: The Final Verdict
+
 While Jeremy Bowers appears to be the primary suspect, a thorough investigation requires validating the reliability of the eyewitness testimony. To ensure no stone was left unturned, I performed an additional check on the second individual, Tushar, to see if he also held a gym membership or was present during the timeframe mentioned by Annabel Miller. This extra step confirms that Jeremy is the only suspect who matches every single piece of evidence. 
 
 ```sql
@@ -246,5 +251,4 @@ Joins: INNER JOIN and LEFT JOIN for cross-table analysis.
 
 Aggregates & Logic: COUNT, ORDER BY, and subqueries.
 
-
-
+Refined project description with AI assistance for clarity.
